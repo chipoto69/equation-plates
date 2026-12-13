@@ -1,0 +1,29 @@
+--- a/render.py
++++ b/render.py
+@@ -20,22 +20,24 @@
+     x = y = 0.1
+     sin, cos = math.sin, math.cos
+     xs = np.empty(n); ys = np.empty(n)
++    xview, yview = memoryview(xs), memoryview(ys)
+     for i in range(burn):
+         x, y = sin(a*y) + c*cos(a*x), sin(b*x) + d*cos(b*y)
+     for i in range(n):
+         x, y = sin(a*y) + c*cos(a*x), sin(b*x) + d*cos(b*y)
+-        xs[i], ys[i] = x, y
++        xview[i], yview[i] = x, y
+     return xs, ys
+ 
+ def dejong(a, b, c, d, n=400000, burn=1000):
+     x = y = 0.1
+     sin, cos = math.sin, math.cos
+     xs = np.empty(n); ys = np.empty(n)
++    xview, yview = memoryview(xs), memoryview(ys)
+     for i in range(burn):
+         x, y = sin(a*y) - cos(b*x), sin(c*x) - cos(d*y)
+     for i in range(n):
+         x, y = sin(a*y) - cos(b*x), sin(c*x) - cos(d*y)
+-        xs[i], ys[i] = x, y
++        xview[i], yview[i] = x, y
+     return xs, ys
+ 
+ def superformula(m, n1, n2, n3, steps=4000):

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Deterministic equation plates. Seed is the work id."""
-import argparse, hashlib, json
+import argparse, hashlib, json, math
 from pathlib import Path
 import numpy as np
 import matplotlib.pyplot as plt
@@ -18,22 +18,26 @@ def seed_floats(seed: str, n: int = 4):
 
 def clifford(a, b, c, d, n=400000, burn=1000):
     x = y = 0.1
+    sin, cos = math.sin, math.cos
     xs = np.empty(n); ys = np.empty(n)
+    xview, yview = memoryview(xs), memoryview(ys)
     for i in range(burn):
-        x, y = np.sin(a*y) + c*np.cos(a*x), np.sin(b*x) + d*np.cos(b*y)
+        x, y = sin(a*y) + c*cos(a*x), sin(b*x) + d*cos(b*y)
     for i in range(n):
-        x, y = np.sin(a*y) + c*np.cos(a*x), np.sin(b*x) + d*np.cos(b*y)
-        xs[i], ys[i] = x, y
+        x, y = sin(a*y) + c*cos(a*x), sin(b*x) + d*cos(b*y)
+        xview[i], yview[i] = x, y
     return xs, ys
 
 def dejong(a, b, c, d, n=400000, burn=1000):
     x = y = 0.1
+    sin, cos = math.sin, math.cos
     xs = np.empty(n); ys = np.empty(n)
+    xview, yview = memoryview(xs), memoryview(ys)
     for i in range(burn):
-        x, y = np.sin(a*y) - np.cos(b*x), np.sin(c*x) - np.cos(d*y)
+        x, y = sin(a*y) - cos(b*x), sin(c*x) - cos(d*y)
     for i in range(n):
-        x, y = np.sin(a*y) - np.cos(b*x), np.sin(c*x) - np.cos(d*y)
-        xs[i], ys[i] = x, y
+        x, y = sin(a*y) - cos(b*x), sin(c*x) - cos(d*y)
+        xview[i], yview[i] = x, y
     return xs, ys
 
 def superformula(m, n1, n2, n3, steps=4000):
