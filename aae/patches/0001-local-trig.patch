@@ -1,0 +1,30 @@
+--- a/render.py
++++ b/render.py
+@@ -18,21 +18,23 @@
+ 
+ def clifford(a, b, c, d, n=400000, burn=1000):
+     x = y = 0.1
++    sin, cos = np.sin, np.cos
+     xs = np.empty(n); ys = np.empty(n)
+     for i in range(burn):
+-        x, y = np.sin(a*y) + c*np.cos(a*x), np.sin(b*x) + d*np.cos(b*y)
++        x, y = sin(a*y) + c*cos(a*x), sin(b*x) + d*cos(b*y)
+     for i in range(n):
+-        x, y = np.sin(a*y) + c*np.cos(a*x), np.sin(b*x) + d*np.cos(b*y)
++        x, y = sin(a*y) + c*cos(a*x), sin(b*x) + d*cos(b*y)
+         xs[i], ys[i] = x, y
+     return xs, ys
+ 
+ def dejong(a, b, c, d, n=400000, burn=1000):
+     x = y = 0.1
++    sin, cos = np.sin, np.cos
+     xs = np.empty(n); ys = np.empty(n)
+     for i in range(burn):
+-        x, y = np.sin(a*y) - np.cos(b*x), np.sin(c*x) - np.cos(d*y)
++        x, y = sin(a*y) - cos(b*x), sin(c*x) - cos(d*y)
+     for i in range(n):
+-        x, y = np.sin(a*y) - np.cos(b*x), np.sin(c*x) - np.cos(d*y)
++        x, y = sin(a*y) - cos(b*x), sin(c*x) - cos(d*y)
+         xs[i], ys[i] = x, y
+     return xs, ys
+ 

@@ -1,0 +1,8 @@
+commit	metric_value	resource_usage	status	hypothesis
+uncommitted	0.343322	NA	baseline	original
+uncommitted	0.308090	NA	keep	Bind numpy sin and cos locally
+uncommitted	0.318492	NA	discard	Accumulate in lists and convert to arrays
+uncommitted	0.088237	NA	keep	Use scalar math trigonometric functions
+uncommitted	0.098270	NA	discard	Accumulate Python floats in lists
+uncommitted	0.075163	NA	keep	Write through float64 memoryviews
+uncommitted	0.076941	NA	discard	Unroll output loop by two
