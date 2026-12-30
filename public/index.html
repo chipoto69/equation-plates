@@ -7,7 +7,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Plates">
-<title>Plates</title>
+<title>Metanomicon Plates — animated studies generated from equations</title>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:ital@1&display=swap" rel="stylesheet">
 <style>
 :root { --void:#0C0B09; --group:#161410; --ink:#E9E5DC; --worn:#9B9588; --hair:#2c2924; --gilt:#C8A24B; --ui:-apple-system,BlinkMacSystemFont,"SF Pro Text",system-ui,sans-serif; --safe-t:env(safe-area-inset-top); --safe-b:env(safe-area-inset-bottom); }
@@ -40,9 +40,134 @@ canvas { width:100%; aspect-ratio:1; display:block; border-radius:16px; backgrou
 .tabbar a[aria-current="page"] { color:var(--gilt); }
 .hero-vid { width:100%; aspect-ratio:16/9; display:block; border-radius:16px; background:#0B0C0E; margin:0 0 14px; object-fit:cover; }
 </style>
+<meta name="description" content="Browse Metanomicon Plates: animated studies generated from equations and seeds. Open a plate to see its equation, or filter the archive.">
+<link rel="canonical" href="https://plates.metanomicon.org/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Metanomicon">
+<meta property="og:title" content="Metanomicon Plates — animated studies generated from equations">
+<meta property="og:description" content="Browse Metanomicon Plates: animated studies generated from equations and seeds. Open a plate to see its equation, or filter the archive.">
+<meta property="og:url" content="https://plates.metanomicon.org/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://metanomicon.org/#organization",
+      "name": "Metanomicon Inc.",
+      "alternateName": "Metanomicon",
+      "url": "https://metanomicon.org/",
+      "sameAs": [
+        "https://init.news/"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://metanomicon.org/#website",
+      "name": "Metanomicon",
+      "url": "https://metanomicon.org/",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://metanomicon.org/#organization"
+      }
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://plates.metanomicon.org/#webpage",
+      "url": "https://plates.metanomicon.org/",
+      "name": "Metanomicon Plates — animated studies generated from equations",
+      "description": "Browse Metanomicon Plates: animated studies generated from equations and seeds. Open a plate to see its equation, or filter the archive.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://metanomicon.org/#website"
+      },
+      "publisher": {
+        "@id": "https://metanomicon.org/#organization"
+      },
+      "breadcrumb": {
+        "@id": "https://plates.metanomicon.org/#breadcrumb"
+      },
+      "mainEntity": {
+        "@type": "ItemList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "url": "https://plates.metanomicon.org/p/20261004"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "url": "https://plates.metanomicon.org/p/20261004b"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "url": "https://plates.metanomicon.org/p/lace-17"
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "url": "https://plates.metanomicon.org/p/twin-17"
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "url": "https://plates.metanomicon.org/p/shell-5"
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "url": "https://plates.metanomicon.org/p/dust-18"
+          }
+        ]
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://plates.metanomicon.org/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Metanomicon",
+          "item": "https://metanomicon.org/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Plates",
+          "item": "https://plates.metanomicon.org/"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+#room-about { width:min(520px,100%); margin:0 auto; padding:4px 16px calc(28px + var(--safe-b)); color:var(--worn); font:13px/1.5 var(--ui); }
+#room-about .room-content { border-top:1px solid var(--hair); padding:12px 4px 0; }
+#room-about p { margin:0 0 8px; }
+#room-about nav { display:flex; flex-wrap:wrap; gap:0 16px; }
+#room-about a { display:inline-flex; align-items:center; min-height:44px; color:var(--ink); text-decoration:underline; text-underline-offset:3px; }
+#room-about a:focus-visible { outline:2px solid var(--gilt); outline-offset:2px; }
+#room-about[hidden] { display:none; }
+@media(max-width:719px) { #room-about p { font-size:16px; } }
+</style>
 </head>
 <body>
-<main id="main"></main>
+<main id="main">
+<h1 class="large">Plates</h1>
+<div class="group"><a class="row" href="/p/20261004"><span><b>clifford</b><small>20261004</small></span></a><a class="row" href="/p/20261004b"><span><b>dejong</b><small>20261004b</small></span></a><a class="row" href="/p/lace-17"><span><b>clifford</b><small>lace-17</small></span></a><a class="row" href="/p/twin-17"><span><b>clifford</b><small>twin-17</small></span></a><a class="row" href="/p/shell-5"><span><b>superformula</b><small>shell-5</small></span></a><a class="row" href="/p/dust-18"><span><b>littlewood</b><small>dust-18</small></span></a></div>
+</main>
+<footer id="room-about"><div class="room-content">
+<p data-room="answer"><span data-room="definition">Plates is a Metanomicon collection that turns mathematical equations into animated visual studies, with each seed identifying a work.</span> Its families are clifford, dejong, superformula and littlewood. Open any plate to view its equation and parameters, or use the archive to filter the collection by family.</p>
+<nav aria-label="Related Plates pages">
+<a href="https://metanomicon.org/">Metanomicon</a>
+<a href="https://canon.metanomicon.org/">Metanomicon root canon</a>
+<a href="https://atmo.metanomicon.org/design-systems/12-plates/index.html">Plates on ATMO</a>
+</nav>
+</div></footer>
 <nav class="tabbar" aria-label="Tabs">
   <a href="/" data-nav="index">Plates</a>
   <a href="/archive" data-nav="archive">Archive</a>
@@ -75,6 +200,13 @@ function boot() {
   render();
 }
 function render() {
+  const roomPath = location.pathname.replace(/\/$/, "") || "/";
+  const roomId = roomPath.startsWith("/p/") ? decodeURIComponent(roomPath.slice(3)) : "";
+  const knownRoom = roomPath === "/archive" || plates.some(p => p.id === roomId);
+  const roomUrl = "https://plates.metanomicon.org" + (knownRoom ? roomPath : "/");
+  document.querySelector('link[rel="canonical"]').setAttribute("href", roomUrl);
+  document.querySelector('meta[property="og:url"]').setAttribute("content", roomUrl);
+  document.getElementById("room-about").hidden = roomPath !== "/";
   stop();
   const path = location.pathname.replace(/\/$/, "") || "/";
   document.querySelectorAll("[data-nav]").forEach(a => a.removeAttribute("aria-current"));
@@ -88,7 +220,7 @@ function render() {
   list();
 }
 function list() {
-  document.title = "Plates";
+  document.title = "Metanomicon Plates — animated studies generated from equations";
   main.innerHTML = `<h1 class="large">Plates</h1><p class="sub">Metanomicon · ${plates.length} · running</p><video class="hero-vid" src="/hero.mp4" muted autoplay loop playsinline></video><div class="group">${plates.map(p => `<a class="row" href="/p/${p.id}"><span class="mark" data-id="${p.id}"></span><span><b>${p.family}</b><small>${p.id} · ${p.status}</small></span><span class="chev">›</span></a>`).join("")}</div>`;
   main.querySelectorAll(".mark").forEach(el => {
     const c = document.createElement("canvas");
